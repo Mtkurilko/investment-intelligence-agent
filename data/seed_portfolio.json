@@ -1,0 +1,11 @@
+{
+  "_comment": "SYNTHETIC test portfolio for the class project. Not a real person's account.",
+  "holdings": [
+    {"ticker": "AAPL", "company": "Apple Inc.", "shares": 12, "note": "synthetic"},
+    {"ticker": "NVDA", "company": "NVIDIA Corp.", "shares": 20, "note": "synthetic"},
+    {"ticker": "MSFT", "company": "Microsoft Corp.", "shares": 5, "note": "synthetic"}
+  ],
+  "watchlist": [
+    {"ticker": "AMD", "reason": "synthetic starter watchlist"}
+  ]
+}

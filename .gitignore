@@ -1,0 +1,21 @@
+# secrets / local stuff
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+.streamlit/secrets.toml
+
+# local databases (rebuilt from data/seed_portfolio.json)
+*.db
+*.sqlite3
+
+# raw run logs; the traces that matter are copied into eval/results/
+logs/
+
+# data/cache IS committed on purpose: it's the frozen SEC/price/news data the
+# final before/after runs used (EDGAR_OFFLINE=1 AV_OFFLINE=1)
+
+# build leftovers
+docs/checkpoint2/checkpoint2_filled.md
