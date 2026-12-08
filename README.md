@@ -63,6 +63,17 @@ python -m tracing.show_trace                           # latest trace as readabl
 python -m unittest discover -s tests -v                # 32 offline unit tests (fake model)
 ```
 
+## Demo (recorded)
+
+`docs/final/demo/` has a recorded run of the main multi-step task, "Give me my weekly briefing for all
+my stocks.", on the same frozen data as the tests:
+
+- `demo_recording.mp4`: the terminal run (`python run.py ...`), real output at 2x speed (~100 s)
+- `terminal_output.txt`: the same output as text
+- `app_answer_top.png`, `app_answer_nvda.png`, `app_execution_trace.png`: the same task in the
+  Streamlit app, with its answer and the execution trace view
+- the two runs' full traces (`trace_*.jsonl`)
+
 ## Evaluation
 
 18 test cases in `eval/test_cases.json` (also `docs/Kurilko_Test_Cases.xlsx`): 6 normal and 12 extreme,
