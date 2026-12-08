@@ -97,6 +97,7 @@ python -m eval.compare eval/results/<before folder> eval/results/<after folder>
 | Avg. LLM steps / tool calls / seconds per case | 3.4 / 2.3 / 26.2 | 3.6 / 2.4 / 24.8 |
 
 Everything else is in:
+- `docs/final/Kurilko_Final_Slides.pdf`: the final presentation slides
 - `docs/final/evaluation_summary.md`: results by category, metrics, second-seed check, limitations
 - `docs/final/failure_analyses.md`: two failures traced to their first bad event, the fixes and retests
 - `docs/final/before_after.md`: case-by-case comparison with trace IDs
