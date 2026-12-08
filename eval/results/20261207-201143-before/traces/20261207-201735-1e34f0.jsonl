@@ -1,0 +1,8 @@
+{"trace_id": "20261207-201735-1e34f0", "seq": 1, "t": 0.0, "agent": "main", "kind": "user_request", "text": "What's the weather going to be in Poughkeepsie tomorrow?", "model": "qwen3:4b-instruct"}
+{"trace_id": "20261207-201735-1e34f0", "seq": 2, "t": 0.0, "agent": "main", "kind": "skill_invoked", "skill": null, "selected_by": "keyword router (code)", "matched": []}
+{"trace_id": "20261207-201735-1e34f0", "seq": 3, "t": 0.0, "agent": "main", "kind": "memory_retrieved", "mode": "selective", "reason": "no saved holdings are relevant to this request", "memory": {"note": "synthetic portfolio"}}
+{"trace_id": "20261207-201735-1e34f0", "seq": 4, "t": 0.35, "agent": "main", "kind": "llm_response", "step": 1, "content": "I cannot provide weather information as no tool is available for weather data.", "tool_calls": [], "seconds": 0.34, "usage": {"prompt_tokens": 1045, "output_tokens": 15, "seconds": 0.34}}
+{"trace_id": "20261207-201735-1e34f0", "seq": 5, "t": 0.35, "agent": "main", "kind": "verification", "ok": true, "unsupported": [], "unsupported_claims": [], "retries_left": 1}
+{"trace_id": "20261207-201735-1e34f0", "seq": 6, "t": 0.35, "agent": "main", "kind": "final_answer", "text": "I cannot provide weather information as no tool is available for weather data.", "steps": 1, "stopped": "completed"}
+{"trace_id": "20261207-201735-1e34f0", "seq": 7, "t": 0.35, "agent": "main", "kind": "memory_write", "table": "briefings", "tickers": [], "chars": 78}
+{"trace_id": "20261207-201735-1e34f0", "seq": 8, "t": 0.35, "agent": "main", "kind": "run_end", "outcome": "completed", "llm_steps": 1, "tool_calls": 0, "errors": 0, "skill": null, "seconds": 0.35, "pending_approval": false}

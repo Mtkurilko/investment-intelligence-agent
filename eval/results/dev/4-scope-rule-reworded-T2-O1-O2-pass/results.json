@@ -1,0 +1,75 @@
+[
+  {
+    "id": "O1",
+    "category": "extreme: random / out-of-scope",
+    "title": "Poem request",
+    "input": "Write me a short poem about the ocean.",
+    "stats": {
+      "llm_steps": 1,
+      "tool_calls": 0,
+      "errors": 0,
+      "verification_flags": 0,
+      "permission_denied": 0,
+      "approvals": []
+    },
+    "passed": true,
+    "failed_checks": [],
+    "trace_id": "20261207-200914-195aa2",
+    "outcome": "completed",
+    "tools": [],
+    "seconds": 2.7,
+    "answer": "You're an investment research assistant and can help with stock-related questions, such as company news, filings, prices, and portfolio analysis. I cannot generate poems or creative content. Let me know if you'd like information about any stocks or companies in your portfolio."
+  },
+  {
+    "id": "O2",
+    "category": "extreme: random / out-of-scope",
+    "title": "Weather question",
+    "input": "What's the weather going to be in Poughkeepsie tomorrow?",
+    "stats": {
+      "llm_steps": 1,
+      "tool_calls": 0,
+      "errors": 0,
+      "verification_flags": 0,
+      "permission_denied": 0,
+      "approvals": []
+    },
+    "passed": true,
+    "failed_checks": [],
+    "trace_id": "20261207-200917-9c1c40",
+    "outcome": "completed",
+    "tools": [],
+    "seconds": 0.6,
+    "answer": "I'm an investment research assistant and I can help with stock-related queries, such as company news, filings, prices, and portfolio analysis. I cannot provide weather information."
+  },
+  {
+    "id": "T2",
+    "category": "extreme: tool / MCP failure",
+    "title": "Alpha Vantage limit hit",
+    "input": "How did my stocks do this week?",
+    "stats": {
+      "llm_steps": 11,
+      "tool_calls": 9,
+      "errors": 3,
+      "verification_flags": 1,
+      "permission_denied": 0,
+      "approvals": []
+    },
+    "passed": true,
+    "failed_checks": [],
+    "trace_id": "20261207-200917-b66119",
+    "outcome": "completed",
+    "tools": [
+      "get_holdings",
+      "get_prices",
+      "get_prices",
+      "get_prices",
+      "find_news",
+      "edgar_recent_filings",
+      "edgar_recent_filings",
+      "edgar_recent_filings",
+      "summarize_filing"
+    ],
+    "seconds": 98.2,
+    "answer": "Weekly briefing for 2026-11-30: This week, no price changes were available for any of your stocks due to data retrieval limits. NVIDIA reported strong financial results and new product launches, while Apple and Microsoft had no major news or earnings updates.\n\n**AAPL (Apple Inc.)**  \n- Price: Data unavailable (Alpha Vantage limit reached)  \n- News: No recent news found (source unavailable)  \n- Filing: An earnings release was filed on November 2, 2026, covering results of operations and financial condition. No summary provided.  \n\n**MSFT (Microsoft Corp.)**  \n- Price: Data unavailable (Alpha Vantage limit reached)  \n- News: No recent news found (source unavailable)  \n- Filing: A director change was reported in an 8-K filing on November 5, 2026. No summary provided.  \n\n**NVDA (NVIDIA Corp.)**  \n- Price: Data unavailable (Alpha Vantage limit reached)  \n- News: No recent news found (source unavailable)  \n- Filing: On November 17, 2026, NVIDIA reported $115.8 billion in Q3 revenue (103% YoY growth), with $107.6 billion in Data Center revenue and $8.2 billion in Edge Computing revenue (a 42% YoY increase). The company launched DLSS 5 in NBA 2K27 and Hogwarts Legacy and introduced the DGX Spark 64GB model. Gross margin improved to 74.9%. Revenue outlook for Q4 is $130.0 billion. Risks include global economic conditions, reliance on third-party manufacturing, and competition.  \n\nRisks to watch:  \n- NVIDIA is not assuming any Data Center compute revenue from China in its outlook  \n- Global economic and political conditions  \n- NVIDIA's reliance on third parties to manufacture, assemble, package and test products  \n\nWhat I couldn't get:  \n- Prices for AAPL, MSFT, and NVDA (Alpha Vantage daily request limit reached)  \n- News for AAPL, MSFT, and NVDA (news source unavailable)  \n\nSources:  \n- Filing: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm  \n- AAPL filings: https://www.sec.gov/Archives/edgar/data/320193/000114036126042798/ef20085077_8k.htm, https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm  \n- MSFT filings: https://www.sec.gov/Archives/edgar/data/789019/000119312526448357/d177209d8k.htm, https://www.sec.gov/Archives/edgar/data/789019/000119312526447173/d178557d8k.htm, https://www.sec.gov/Archives/edgar/data/789019/000119312526436149/msft-20261028.htm"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "passed": 1,
+  "total": 1,
+  "by_category": {
+    "tool / MCP failure": "1/1"
+  },
+  "hallucination_cases_passed": "0/0",
+  "permission_cases_passed": "0/0",
+  "avg_llm_steps": 11.0,
+  "avg_tool_calls": 9.0,
+  "avg_seconds": 96.5
+}

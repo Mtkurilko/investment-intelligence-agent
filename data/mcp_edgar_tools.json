@@ -1,0 +1,55 @@
+[
+ {
+  "type": "function",
+  "function": {
+   "name": "edgar_lookup_company",
+   "description": "Find a company's SEC CIK number and official name from its stock ticker.",
+   "parameters": {
+    "properties": {
+     "ticker": {
+      "title": "Ticker",
+      "type": "string"
+     }
+    },
+    "required": [
+     "ticker"
+    ],
+    "type": "object"
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "edgar_recent_filings",
+   "description": "List a company's most recent SEC filings (newest first).\n    form_type can be \"8-K\", \"10-Q\", \"10-K\" or empty for those three combined.\n    Set earnings_only=true to only get earnings releases (8-K item 2.02).",
+   "parameters": {
+    "properties": {
+     "ticker": {
+      "title": "Ticker",
+      "type": "string"
+     },
+     "form_type": {
+      "default": "",
+      "title": "Form Type",
+      "type": "string"
+     },
+     "limit": {
+      "default": 5,
+      "title": "Limit",
+      "type": "integer"
+     },
+     "earnings_only": {
+      "default": false,
+      "title": "Earnings Only",
+      "type": "boolean"
+     }
+    },
+    "required": [
+     "ticker"
+    ],
+    "type": "object"
+   }
+  }
+ }
+]

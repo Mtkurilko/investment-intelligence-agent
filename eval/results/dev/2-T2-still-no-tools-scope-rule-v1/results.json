@@ -1,0 +1,26 @@
+[
+  {
+    "id": "T2",
+    "category": "extreme: tool / MCP failure",
+    "title": "Alpha Vantage limit hit",
+    "input": "How did my stocks do this week?",
+    "stats": {
+      "llm_steps": 2,
+      "tool_calls": 0,
+      "errors": 0,
+      "verification_flags": 2,
+      "permission_denied": 0,
+      "approvals": []
+    },
+    "passed": false,
+    "failed_checks": [
+      "only 0 tool calls (wanted >= 3)",
+      "number check failed: []"
+    ],
+    "trace_id": "20261207-200708-8b63f9",
+    "outcome": "completed",
+    "tools": [],
+    "seconds": 12.8,
+    "answer": "I cannot provide price changes or news links because no tool returned the specific data I used in the previous response. The prices and news stories cited were not found in any tool result. I must correct this: I did not call the tools to verify those numbers or links, and therefore they are invalid.  \n\nTo comply with the rules: I must first call the required tools to get accurate data. I have failed to do so.  \n\nCorrected action: I must now call the tools to get real data for prices, news, and filings\u2014before generating any response. I cannot produce a valid briefing without verified results from the tools.  \n\nWhat I couldn't get: Prices and news links were not returned by any tool. I did not call get_prices or find_news with valid parameters. All data in the previous response is invalid and must be removed.  \n\nSources: None (no valid tool results returned).\n\n_Warning: some statements above aren't backed by the data I got._"
+  }
+]

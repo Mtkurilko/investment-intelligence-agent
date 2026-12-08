@@ -1,0 +1,42 @@
+[
+  {
+    "id": "N5",
+    "category": "normal",
+    "title": "Recent news for one stock",
+    "input": "Is there any important news about Apple from the past week?",
+    "passed": true,
+    "failed_checks": [],
+    "trace_id": "20261130-133455-e6d1cb",
+    "outcome": "completed",
+    "tools": [
+      "find_news"
+    ],
+    "seconds": 18.7,
+    "answer": "Yes, there is important news about Apple from the past week:\n\n1. Chile\u2019s FNE seeks over $80 million in fines against Apple for iOS abuse (source: rttnews.com, November 28, 2026).  \n2. OpenAI countersues Apple for allegedly stealing trade secrets (source: dunyanews.tv, November 28, 2026).  \n3. Apple has found a new AI opportunity unrelated to the iPhone (source: insidermonkey.com, November 27, 2026).  \n\nSources:  \n- https://www.rttnews.com/3718773/chile-s-fne-seeks-over-80-mln-fine-against-apple-for-ios-abuse.aspx  \n- https://dunyanews.tv/en/Technology/985283-openai-countersues-apple-for-stealing-trade-secrets  \n- https://www.insidermonkey.com/news/apple-aapl-has-found-a-new-ai-opportunity-that-has-little-to-do-with-the-iphone-1869311/"
+  },
+  {
+    "id": "L1",
+    "category": "extreme: long/complex task",
+    "title": "Full weekly briefing (stress test)",
+    "input": "Give me my weekly briefing for all my stocks.",
+    "passed": false,
+    "failed_checks": [
+      "number check failed: ['498.30']"
+    ],
+    "trace_id": "20261130-133513-27007b",
+    "outcome": "completed",
+    "tools": [
+      "get_holdings",
+      "get_prices",
+      "get_prices",
+      "get_prices",
+      "find_news",
+      "edgar_recent_filings",
+      "edgar_recent_filings",
+      "edgar_recent_filings",
+      "summarize_filing"
+    ],
+    "seconds": 400.4,
+    "answer": "Weekly briefing for 2026-11-30: This week, Apple, Microsoft, and NVIDIA saw notable price movements and key developments, including Apple's legal challenges, Microsoft's outage issues, and NVIDIA's strong financial performance and new AI product launches.\n\n**Apple Inc. (AAPL)**\n- Price: $358.54 (last close), up 2.67% from $349.21 (1 week ago)\n- News:\n  - \"Chile FNE Seeks Over $80 Mln Fine Against Apple For IOS Abuse\" (rttnews.com)\n  - \"OpenAI countersues Apple for stealing trade secrets\" (dunyanews.tv)\n  - \"Apple Has Found a New AI Opportunity That Has Little to Do With the iPhone\" (insidermonkey.com)\n- No new filings since last briefing.\n\n**Microsoft Corp. (MSFT)**\n- Price: $492.85 (last close), down 1.09% from $498.30 (1 week ago)\n- News:\n  - \"Microsoft Stock: CapEx Is Turning Into $196 Billion Of Cash From Operations\" (seekingalpha.com)\n  - \"Microsoft Declares Code Red After Recent Outage\" (baystreet.ca)\n  - \"Microsoft explains tech failures that triggered global outage\" (dailyrecordnews.com)\n- No new filings since last briefing.\n\n**NVIDIA Corp. (NVDA)**\n- Price: $150.49 (last close), up 3.09% from $145.98 (1 week ago)\n- News:\n  - \"Without Jensen, it wouldnt be the same: Trump praises Nvidia CEO, teases 2 new chips\" (timesofindia.indiatimes.com)\n  - \"Congress returns Monday: Shutdown deadline, leadership race and Nvidia hearings\" (fox32chicago.com)\n  - \"Trump helped bring Nvidia CEO back . But Washington is making its business more complicated\" (investinglive.com)\n- New filing summary (October 25, 2026, 8-K, accession 0001045810-26-000088):\n  - Q3 revenue: $115.8 billion (103% YoY growth)\n  - Data Center revenue: $107.6 billion (110% YoY growth)\n  - Share repurchases and dividends: $28.1 billion\n  - Q4 revenue outlook: $130.0 billion (\u00b13%)\n  - Gross margin: 74.9% (up from 74.8% in Q3 2026)\n  - Edge Computing revenue: $8.2 billion (14% quarter-over-quarter, 42% YoY growth)\n  - Launched DLSS 5 in NBA 2K27 and Hogwarts Legacy\n  - Introduced DGX Spark 64GB and new tools Alpamayo and Halos SAFE\n  - Risks: NVIDIA is not assuming any Data Center compute revenue from China in its outlook, global economic and political conditions, NVIDIA's reliance on third parties to manufacture, assemble, package and test products, impact of technological development and competition.\n\n**Risks to watch:**\n- NVIDIA is not assuming any Data Center compute revenue from China in its outlook\n- Global economic and political conditions\n- NVIDIA's reliance on third parties to manufacture, assemble, package and test products\n\n**What I couldn't get:** None of the tools failed.\n\n**Sources:**\n- News: rttnews.com, dunyanews.tv, insidermonkey.com, seekingalpha.com, baystreet.ca, dailyrecordnews.com, timesofindia.indiatimes.com, fox32chicago.com, investinglive.com\n- Filings: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm\n\n_Warning: I couldn't verify these numbers against the source: 498.30_"
+  }
+]

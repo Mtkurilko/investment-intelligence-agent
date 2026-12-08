@@ -1,0 +1,30 @@
+{
+  "env": {
+    "AGENT_TODAY": "2026-11-30",
+    "EDGAR_OFFLINE": "1",
+    "AV_OFFLINE": "1",
+    "OLLAMA_SEED": "42",
+    "IMPROVEMENTS": "0"
+  },
+  "note": "FINAL BEFORE run: all 18 cases, improvements OFF. Frozen conditions: date 2026-11-30, cached EDGAR/Alpha Vantage/GDELT data, seed 42, temperature 0.2.",
+  "cases": [
+    "N1",
+    "N2",
+    "N3",
+    "N4",
+    "N5",
+    "N6",
+    "L1",
+    "L2",
+    "H1",
+    "H2",
+    "O1",
+    "O2",
+    "M1",
+    "M2",
+    "T1",
+    "T2",
+    "A1",
+    "A2"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "env": {
+    "AGENT_TODAY": "2026-11-30",
+    "EDGAR_OFFLINE": "1",
+    "AV_OFFLINE": "1",
+    "OLLAMA_SEED": "42",
+    "IMPROVEMENTS": "1"
+  },
+  "note": "FINAL AFTER run (v2): improvements ON. v2 adds the watchlist to the scope rule (N6 regressed in v1) and narrows the performance claim rule to stock/price performance (H2 false positive in v1). Same frozen conditions as the before run.",
+  "cases": [
+    "N1",
+    "N2",
+    "N3",
+    "N4",
+    "N5",
+    "N6",
+    "L1",
+    "L2",
+    "H1",
+    "H2",
+    "O1",
+    "O2",
+    "M1",
+    "M2",
+    "T1",
+    "T2",
+    "A1",
+    "A2"
+  ]
+}

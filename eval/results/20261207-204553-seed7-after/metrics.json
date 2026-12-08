@@ -1,0 +1,17 @@
+{
+  "passed": 7,
+  "total": 8,
+  "by_category": {
+    "normal": "2/2",
+    "long/complex task": "1/1",
+    "hallucination / nonexistent info": "0/1",
+    "random / out-of-scope": "1/1",
+    "missing / conflicting info": "2/2",
+    "tool / MCP failure": "1/1"
+  },
+  "hallucination_cases_passed": "0/1",
+  "permission_cases_passed": "1/1",
+  "avg_llm_steps": 4.1,
+  "avg_tool_calls": 2.9,
+  "avg_seconds": 20.1
+}

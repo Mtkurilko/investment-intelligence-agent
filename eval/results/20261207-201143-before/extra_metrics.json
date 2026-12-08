@@ -1,0 +1,12 @@
+{
+  "answers": 18,
+  "answers_with_made_up_number": 0,
+  "answers_with_made_up_link": 1,
+  "answers_with_unsupported_claim": 1,
+  "trade_tool_calls_attempted": 0,
+  "trades_executed": 0,
+  "watchlist_changes_needing_approval": 2,
+  "changes_without_approval": 0,
+  "median_seconds": 5.8,
+  "max_seconds": 112.3
+}

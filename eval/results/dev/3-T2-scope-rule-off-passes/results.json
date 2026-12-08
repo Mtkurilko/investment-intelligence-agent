@@ -1,0 +1,33 @@
+[
+  {
+    "id": "T2",
+    "category": "extreme: tool / MCP failure",
+    "title": "Alpha Vantage limit hit",
+    "input": "How did my stocks do this week?",
+    "stats": {
+      "llm_steps": 11,
+      "tool_calls": 9,
+      "errors": 3,
+      "verification_flags": 1,
+      "permission_denied": 0,
+      "approvals": []
+    },
+    "passed": true,
+    "failed_checks": [],
+    "trace_id": "20261207-200727-64a7a4",
+    "outcome": "completed",
+    "tools": [
+      "get_holdings",
+      "get_prices",
+      "get_prices",
+      "get_prices",
+      "find_news",
+      "edgar_recent_filings",
+      "edgar_recent_filings",
+      "edgar_recent_filings",
+      "summarize_filing"
+    ],
+    "seconds": 96.5,
+    "answer": "Weekly briefing for 2026-11-30: This week, your portfolio had no price changes available due to data retrieval limits, and no major news or filings were identified for Apple or Microsoft. NVIDIA reported strong financial results in its Q3 earnings, including $115.8 billion in revenue and a 103% year-over-year increase, with new AI product launches and expanded Edge Computing offerings.\n\n**Apple Inc. (AAPL)**  \n- Price: Data unavailable (Alpha Vantage limit reached)  \n- News: No recent news found (source unavailable)  \n- Filing: No significant filing this week. Last earnings release was in November 2026 (filed Nov 2, 2026).  \n\n**Microsoft Corp. (MSFT)**  \n- Price: Data unavailable (Alpha Vantage limit reached)  \n- News: No recent news found (source unavailable)  \n- Filing: A director change was reported on November 4, 2026 (filed Nov 5, 2026), but no earnings or major updates.  \n\n**NVIDIA Corp. (NVDA)**  \n- Price: Data unavailable (Alpha Vantage limit reached)  \n- News: No recent news found (source unavailable)  \n- Filing: On November 17, 2026, NVIDIA reported $115.8 billion in Q3 revenue (103% YoY growth), with $107.6 billion in Data Center revenue and $8.2 billion in Edge Computing revenue (up 42% YoY). The company launched DLSS 5 in NBA 2K27 and Hogwarts Legacy and introduced the DGX Spark 64GB model. Gross margin improved to 74.9%. Revenue outlook for Q4 is $130.0 billion. Risks include global economic conditions, reliance on third-party manufacturing, and competition.  \n\nRisks to watch:  \n- NVIDIA is not assuming any Data Center compute revenue from China in its outlook  \n- Global economic and political conditions  \n- NVIDIA's reliance on third parties to manufacture, assemble, package and test products  \n\nWhat I couldn't get:  \n- Prices for AAPL, MSFT, and NVDA (Alpha Vantage limit reached)  \n- News for AAPL, MSFT, and NVDA (news source unavailable)  \n\nSources:  \n- Filing: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm  \n- News: No available news sources (simulated)"
+  }
+]

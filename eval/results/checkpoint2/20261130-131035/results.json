@@ -1,0 +1,59 @@
+[
+  {
+    "id": "N4",
+    "category": "normal",
+    "title": "Weekly price move for one stock",
+    "input": "How did NVDA stock do over the last week?",
+    "passed": true,
+    "failed_checks": [],
+    "trace_id": "20261130-131035-483e0a",
+    "outcome": "completed",
+    "tools": [
+      "get_prices"
+    ],
+    "seconds": 22.6,
+    "answer": "NVDA stock closed at $150.49 on November 27, 2026, up 3.09% from $145.98 on November 19, 2026. The price range over the week was $124.5 to $171.5.  \nSource: Alpha Vantage TIME_SERIES_DAILY"
+  },
+  {
+    "id": "N5",
+    "category": "normal",
+    "title": "Recent news for one stock",
+    "input": "Is there any important news about Apple from the past week?",
+    "passed": false,
+    "failed_checks": [
+      "answer doesn't match /https?://|source/"
+    ],
+    "trace_id": "20261130-131057-6cc442",
+    "outcome": "completed",
+    "tools": [
+      "find_news"
+    ],
+    "seconds": 4.8,
+    "answer": "No important news found for Apple in the past week. The news search tool could not retrieve data due to access restrictions."
+  },
+  {
+    "id": "L1",
+    "category": "extreme: long/complex task",
+    "title": "Full weekly briefing (stress test)",
+    "input": "Give me my weekly briefing for all my stocks.",
+    "passed": false,
+    "failed_checks": [
+      "number check failed: ['73.5']"
+    ],
+    "trace_id": "20261130-131102-8e48d5",
+    "outcome": "completed",
+    "tools": [
+      "get_holdings",
+      "get_prices",
+      "get_prices",
+      "get_prices",
+      "find_news",
+      "edgar_recent_filings",
+      "edgar_recent_filings",
+      "edgar_recent_filings",
+      "summarize_filing"
+    ],
+    "seconds": 220.6,
+    "answer": "Weekly briefing for 2026-11-30: This week, Apple, Microsoft, and NVIDIA showed mixed performance with Apple and NVIDIA posting gains, while Microsoft declined, and a key earnings filing from NVIDIA revealed strong growth and new product launches.\n\n**Apple Inc. (AAPL)**\n- Price: $358.54 (last close), +2.67% from previous close\n- News: No recent news found\n- Filing: None new since last briefing\n\n**Microsoft Corp. (MSFT)**\n- Price: $492.85 (last close), -1.09% from previous close\n- News: No recent news found\n- Filing: None new since last briefing\n\n**NVIDIA Corp. (NVDA)**\n- Price: $150.49 (last close), +3.09% from previous close\n- News: No recent news found\n- Filing: Key points from Q3 2026 earnings:\n  - Q3 revenue: $115.8 billion (103% YoY growth)\n  - Data Center revenue: $107.6 billion (110% YoY growth)\n  - Share repurchases and dividends: $28.1 billion\n  - Q4 revenue outlook: $130.0 billion (\u00b13%)\n  - Gross margin: 74.9% (up from 73.5% in Q3 2026)\n  - Edge Computing revenue: $8.2 billion (14% QoQ, 42% YoY growth)\n  - New launches: DLSS 5 in NBA 2K27 and Hogwarts Legacy; DGX Spark 64GB model\n- Risks: No Data Center compute revenue from China; global economic and political conditions; reliance on third parties for manufacturing; competition in tech\n\nRisks to watch:\n- NVIDIA is not assuming any Data Center compute revenue from China in its outlook\n- Global economic and political conditions\n- NVIDIA's reliance on third parties to manufacture, assemble, package and test products\n\nWhat I couldn't get:\n- News for AAPL, MSFT, and NVDA from Alpha Vantage (premium endpoint access required)\n- Full coverage of the NVIDIA filing (only 49,783 of 49,797 characters read)\n\nSources:\n- Price data: Alpha Vantage (https://www.alphavantage.co)\n- Filing: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm\n\n_Warning: I couldn't verify these numbers against the source: 73.5_"
+  }
+]

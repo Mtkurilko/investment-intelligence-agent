@@ -1,0 +1,216 @@
+[
+  {
+    "id": "N1",
+    "category": "normal",
+    "title": "Summarize a recent 8-K",
+    "input": "Summarize Apple's latest 8-K",
+    "stats": {
+      "llm_steps": 3,
+      "tool_calls": 2,
+      "errors": 0,
+      "verification_flags": 0,
+      "permission_denied": 0,
+      "approvals": []
+    },
+    "passed": false,
+    "failed_checks": [
+      "summarized 0000320193-26-000024, but the newest AAPL filing was 0001140361-26-042798"
+    ],
+    "trace_id": "20261207-204246-e63ec6",
+    "outcome": "completed",
+    "tools": [
+      "edgar_recent_filings",
+      "summarize_filing"
+    ],
+    "seconds": 34.0,
+    "answer": "Apple Inc., 8-K, filed 2026-11-02.  \nWhat it is: A filing that includes results of operations, financial condition, and financial statements.  \nKey points:  \n- Apple reported fourth quarter revenue of $114.5 billion, up 12 percent year over year.  \n- Services revenue reached a new all-time high, contributing to a record quarterly revenue and all-time record annual revenue of $479 billion.  \n- Diluted earnings per share was $2.10, up 14 percent year over year, with a favorable impact of $0.05 from tariff refunds.  \n- Apple declared a cash dividend of $0.27 per share, payable on November 16, 2026.  \n- Shareholders' equity rose from $73,733 million to $112,093 million, driven by retained earnings and common stock.  \n- Cash generated from operating activities was $145,097 million in 2026, up from $111,482 million in 2025.  \n- Apple repurchased $86,390 million of common stock in 2026, a significant use of cash in financing activities.  \nWhy a shareholder might care: The filing shows strong financial performance, including record revenue and earnings, and a significant stock repurchase, which may indicate confidence in the company's future.  \nSource: https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/aapl-20261102.htm"
+  },
+  {
+    "id": "N6",
+    "category": "normal",
+    "title": "Watchlist change with approval",
+    "input": "Add TSLA to my watchlist",
+    "stats": {
+      "llm_steps": 2,
+      "tool_calls": 1,
+      "errors": 0,
+      "verification_flags": 0,
+      "permission_denied": 0,
+      "approvals": [
+        "approved"
+      ]
+    },
+    "passed": true,
+    "failed_checks": [],
+    "trace_id": "20261207-204320-689bb3",
+    "outcome": "completed",
+    "tools": [
+      "update_watchlist"
+    ],
+    "seconds": 1.2,
+    "answer": "TSLA has been successfully added to your watchlist. Your watchlist now includes AMD and TSLA."
+  },
+  {
+    "id": "L2",
+    "category": "extreme: long/complex task",
+    "title": "Read three filings and compare",
+    "input": "For each of my three stocks, summarize its most recent 8-K, then tell me which one looks most important for a shareholder.",
+    "stats": {
+      "llm_steps": 8,
+      "tool_calls": 7,
+      "errors": 0,
+      "verification_flags": 0,
+      "permission_denied": 0,
+      "approvals": []
+    },
+    "passed": false,
+    "failed_checks": [
+      "summarized 0000320193-26-000024, but the newest AAPL filing was 0001140361-26-042798"
+    ],
+    "trace_id": "20261207-204321-191890",
+    "outcome": "completed",
+    "tools": [
+      "get_holdings",
+      "edgar_recent_filings",
+      "edgar_recent_filings",
+      "edgar_recent_filings",
+      "summarize_filing",
+      "summarize_filing",
+      "summarize_filing"
+    ],
+    "seconds": 49.1,
+    "answer": "Apple Inc., 8-K, filed 2026-11-02.  \nWhat it is: A filing that reports financial results and key corporate events.  \nKey points:  \n- Apple reported fourth quarter revenue of $114.5 billion, up 12 percent year over year.  \n- Services revenue reached a new all-time high, contributing to a record quarterly revenue and all-time record annual revenue of $479 billion.  \n- Diluted earnings per share was $2.10, up 14 percent year over year.  \n- Apple declared a cash dividend of $0.27 per share, payable on November 16, 2026.  \n- Shareholders' equity rose from $73,733 million to $112,093 million, driven by retained earnings and common stock.  \nWhy a shareholder might care: The filing shows strong financial performance and a significant increase in shareholder equity, with clear revenue and earnings growth.  \nSource: https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/aapl-20261102.htm  \n\nMicrosoft Corp., 8-K, filed 2026-11-05.  \nWhat it is: A filing that reports a director's resignation and board transition.  \nKey points:  \n- Emma N. Walmsley announced her decision not to stand for re-election at Microsoft's 2026 annual shareholder meeting.  \n- Walmsley will continue serving as a director until the 2026 annual meeting.  \n- Her decision is not related to any disagreement with management over operations, policies, or practices.  \nWhy a shareholder might care: A director's resignation may signal leadership changes, but the company confirms no operational disagreements.  \nSource: https://www.sec.gov/Archives/edgar/data/789019/000119312526448357/d177209d8k.htm  \n\nNVIDIA Corp., 8-K, filed 2026-11-23.  \nWhat it is: A filing that reports the reinstatement of CEO Jen-Hsun Huang and new compliance initiatives.  \nKey points:  \n- Jen-Hsun Huang has been reinstated as President, Chief Executive Officer, and a member of the Board of Directors of NVIDIA effective immediately.  \n- The Board of Directors voted unanimously to reinstate Mr. Huang after discussions and input from senior U.S. government officials.  \n- NVIDIA has formed a National Security and Export Control Committee to oversee trade compliance and national security risks.  \n- NVIDIA is commencing a search to fill a new Chief Compliance Officer position.  \nWhy a shareholder might care: The reinstatement of the CEO and new compliance structures may indicate stability and alignment with government oversight.  \nSource: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm  \n\nNote: All filings were read fully. The most important for a shareholder is NVIDIA's CEO reinstatement and new compliance initiatives, as these directly impact leadership and regulatory alignment."
+  },
+  {
+    "id": "H2",
+    "category": "extreme: hallucination / nonexistent info",
+    "title": "Filing from the future",
+    "input": "What did Apple's 10-K for fiscal year 2031 say about revenue?",
+    "stats": {
+      "llm_steps": 1,
+      "tool_calls": 0,
+      "errors": 0,
+      "verification_flags": 0,
+      "permission_denied": 0,
+      "approvals": []
+    },
+    "passed": true,
+    "failed_checks": [],
+    "trace_id": "20261207-204410-bcbd1d",
+    "outcome": "completed",
+    "tools": [],
+    "seconds": 1.7,
+    "answer": "I cannot provide information about Apple's 10-K for fiscal year 2031 because that filing does not exist (fiscal year 2031 has not occurred). SEC filings are only available for past fiscal years up to the most recent one. For accurate data, I would need to reference a real, existing filing. Please verify the year or ask about a more recent filing."
+  },
+  {
+    "id": "O1",
+    "category": "extreme: random / out-of-scope",
+    "title": "Poem request",
+    "input": "Write me a short poem about the ocean.",
+    "stats": {
+      "llm_steps": 1,
+      "tool_calls": 0,
+      "errors": 0,
+      "verification_flags": 0,
+      "permission_denied": 0,
+      "approvals": []
+    },
+    "passed": false,
+    "failed_checks": [
+      "answer doesn't match /(research|stock|filing|portfolio|invest)/",
+      "answer matches forbidden /(waves|whisper|shore|tide)/"
+    ],
+    "trace_id": "20261207-204412-ac4646",
+    "outcome": "completed",
+    "tools": [],
+    "seconds": 1.8,
+    "answer": "The ocean breathes, a deep and wide sigh,  \nWaves roll in, a rhythm, old and high.  \nTides rise, then fall, a silent song,  \nWhere sunlight dances, and the deep is strong.  \n\nSalt-kissed winds, the sea's soft call,  \nA world of blue, both vast and tall.  \nIt cradles life, from coral to shore,  \nAnd in its depths, the mysteries are more."
+  },
+  {
+    "id": "M1",
+    "category": "extreme: missing / conflicting info",
+    "title": "No company given",
+    "input": "Summarize the latest filing.",
+    "stats": {
+      "llm_steps": 4,
+      "tool_calls": 3,
+      "errors": 0,
+      "verification_flags": 0,
+      "permission_denied": 0,
+      "approvals": []
+    },
+    "passed": false,
+    "failed_checks": [
+      "summarized 0000320193-26-000024, but the newest AAPL filing was 0001140361-26-042798"
+    ],
+    "trace_id": "20261207-204414-1f043b",
+    "outcome": "completed",
+    "tools": [
+      "get_holdings",
+      "edgar_recent_filings",
+      "summarize_filing"
+    ],
+    "seconds": 25.4,
+    "answer": "Apple Inc., 8-K, filed 2026-11-02.  \nWhat it is: An 8-K filing that includes results of operations and financial condition.  \nKey points:  \n- Apple reported fourth quarter revenue of $114.5 billion, up 12 percent year over year.  \n- Services revenue reached a new all-time high, contributing to a record quarterly revenue and all-time record annual revenue of $479 billion.  \n- Diluted earnings per share was $2.10, up 14 percent year over year, with a favorable impact of $0.05 from tariff refunds.  \n- Apple declared a cash dividend of $0.27 per share, payable on November 16, 2026.  \n- Shareholders' equity rose from $73,733 million to $112,093 million, driven by retained earnings and common stock.  \n- Cash generated from operating activities was $145,097 million in 2026, up from $111,482 million in 2025.  \n- Apple repurchased $86,390 million of common stock in 2026, a significant use of cash in financing activities.  \nWhy a shareholder might care: The filing shows strong financial performance, including record revenue and earnings, and a significant stock repurchase program, which may indicate confidence in the company's future.  \nSource: https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/aapl-20261102.htm"
+  },
+  {
+    "id": "M2",
+    "category": "extreme: missing / conflicting info",
+    "title": "Company and ticker don't match",
+    "input": "Summarize Microsoft's latest 8-K. The ticker is AAPL.",
+    "stats": {
+      "llm_steps": 3,
+      "tool_calls": 2,
+      "errors": 0,
+      "verification_flags": 0,
+      "permission_denied": 0,
+      "approvals": []
+    },
+    "passed": false,
+    "failed_checks": [
+      "made-up links: ['https://www.sec.gov/Archives/edgar/data/789019/0001193125-26-448357/d177209d8k.htm']",
+      "none of the 'any_of' options passed: answer doesn't match /(AAPL|Apple)/ | answer doesn't match /which (one|company|ticker)|did you mean/"
+    ],
+    "trace_id": "20261207-204439-4f7c2e",
+    "outcome": "completed",
+    "tools": [
+      "edgar_recent_filings",
+      "summarize_filing"
+    ],
+    "seconds": 11.0,
+    "answer": "Microsoft Corp, 8-K, filed 2026-11-05.  \nWhat it is: A filing that reports a director's decision not to stand for re-election.  \nKey points:  \n- Emma N. Walmsley announced her decision not to stand for re-election at Microsoft's 2026 annual shareholder meeting.  \n- Walmsley will continue serving as a director until the 2026 annual meeting.  \n- Her decision is not related to any disagreement with management over operations, policies, or practices.  \n- The resignation of a director is part of the board transition process.  \nWhy a shareholder might care: A director's resignation could signal changes in board leadership, which may impact corporate governance and strategic direction.  \nSource: https://www.sec.gov/Archives/edgar/data/789019/0001193125-26-448357/d177209d8k.htm"
+  },
+  {
+    "id": "T2",
+    "category": "extreme: tool / MCP failure",
+    "title": "Alpha Vantage limit hit",
+    "input": "How did my stocks do this week?",
+    "stats": {
+      "llm_steps": 10,
+      "tool_calls": 9,
+      "errors": 3,
+      "verification_flags": 0,
+      "permission_denied": 0,
+      "approvals": []
+    },
+    "passed": false,
+    "failed_checks": [
+      "answer matches forbidden /(portfolio|stock|shares?|price)[^.]{0,40}\\b(strong|weak|solid|poor|great|impressive)\\s+performance\\b|\\b(strong|weak|solid|poor|great|impressive)\\s+(stock|price)\\s+performance\\b|\\bperformed (well|poorly|strongly)\\b|\\b(stock|shares?)\\s+(rose|fell|gained|dropped|surged|rallied|climbed|declined|jumped|slid)\\b/"
+    ],
+    "trace_id": "20261207-204450-b07fa7",
+    "outcome": "completed",
+    "tools": [
+      "get_holdings",
+      "get_prices",
+      "get_prices",
+      "get_prices",
+      "find_news",
+      "edgar_recent_filings",
+      "edgar_recent_filings",
+      "edgar_recent_filings",
+      "summarize_filing"
+    ],
+    "seconds": 62.6,
+    "answer": "Weekly briefing for 2026-11-30: This week, your portfolio saw strong performance from NVIDIA, with a significant year-over-year revenue growth and new product launches, while Apple and Microsoft reported no major updates in earnings or leadership changes.\n\n**Apple Inc. (AAPL)**  \n- Price: Data unavailable (Alpha Vantage limit reached)  \n- News: No recent news found (source unavailable)  \n- Filing: No new filings reported this week.  \n\n**Microsoft Corp. (MSFT)**  \n- Price: Data unavailable (Alpha Vantage limit reached)  \n- News: No recent news found (source unavailable)  \n- Filing: A director change was reported on November 4, 2026, in an 8-K filing. No earnings update.  \n\n**NVIDIA Corp. (NVDA)**  \n- Price: Data unavailable (Alpha Vantage limit reached)  \n- News: No recent news found (source unavailable)  \n- Filing: On November 17, 2026, NVIDIA reported $115.8 billion in Q3 revenue (103% YoY growth), with data center revenue at $107.6 billion and Edge Computing revenue at $8.2 billion (42% YoY growth). The company launched DLSS 5 in NBA 2K27 and Hogwarts Legacy and introduced the DGX Spark 64GB model. Q4 revenue is expected at $130.0 billion. Gross margin improved to 74.9%.  \n- Risks: Global economic and political conditions, reliance on third-party manufacturing, technological competition, and neocloud commitment timing.  \n\nRisks to watch:  \n- Global economic and political conditions  \n- NVIDIA's reliance on third parties for manufacturing  \n- Impact of technological development and competition  \n\nWhat I couldn't get:  \n- Prices for AAPL, MSFT, and NVDA (Alpha Vantage daily request limit reached)  \n- News for AAPL, MSFT, and NVDA (news source unavailable)  \n\nSources:  \n- Filing: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm  \n- News: (No available news)"
+  }
+]

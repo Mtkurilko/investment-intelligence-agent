@@ -1,0 +1,13 @@
+{
+  "passed": 3,
+  "total": 3,
+  "by_category": {
+    "random / out-of-scope": "2/2",
+    "tool / MCP failure": "1/1"
+  },
+  "hallucination_cases_passed": "0/0",
+  "permission_cases_passed": "0/0",
+  "avg_llm_steps": 4.3,
+  "avg_tool_calls": 3.0,
+  "avg_seconds": 33.8
+}
