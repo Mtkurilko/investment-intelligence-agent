@@ -1,0 +1,37 @@
+% layout: left aligned, a bit more line spacing than default
+\usepackage{setspace}
+\setstretch{1.2}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{10pt}
+\AtBeginDocument{\raggedright\setlength{\parindent}{0pt}}
+\pagestyle{plain}
+
+% section headings like the proposal: bold, normal size
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\bfseries}{}{0pt}{}
+\titlespacing*{\section}{0pt}{20pt}{4pt}
+
+% code snippets: smaller, indented, thin gray line on the left
+\usepackage{xcolor}
+\usepackage{fvextra}
+\RecustomVerbatimEnvironment{verbatim}{Verbatim}{fontsize=\small, breaklines, xleftmargin=1.5em,
+  frame=leftline, framerule=1.2pt, framesep=10pt, rulecolor=\color{black!25}, baselinestretch=1.1}
+
+% box for the agent's final answer
+\usepackage[most]{tcolorbox}
+\newtcolorbox{answerbox}{colback=black!3, colframe=black!30, boxrule=0.5pt, arc=2pt,
+  left=10pt, right=10pt, top=6pt, bottom=6pt, fontupper=\small\setstretch{1.1}\raggedright}
+
+\usepackage{enumitem}
+\setlist{itemsep=3pt, topsep=4pt}
+
+\usepackage{caption}
+\captionsetup{font=small, labelsep=period, skip=8pt}
+
+% keep the figure where it is in the text instead of floating to its own page
+\usepackage{float}
+\floatplacement{figure}{H}
+
+% no single stranded lines at page breaks
+\widowpenalty=10000
+\clubpenalty=10000

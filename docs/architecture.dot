@@ -1,0 +1,64 @@
+// render: dot -Tpng -Gdpi=300 docs/architecture.dot -o docs/architecture.png
+// solid = working now, dashed = planned / incomplete
+digraph G {
+  rankdir=TB;
+  graph [fontname="Times-Roman", fontsize=15, nodesep=0.3, ranksep=0.45, pad=0.05,
+         label="\nLegend:  solid box = implemented,  dashed box = planned (not built)", labelloc=b];
+  node  [shape=box, fontname="Times-Roman", fontsize=15, margin="0.1,0.05"];
+  edge  [fontname="Times-Roman", fontsize=12, arrowsize=0.7];
+
+  // row 1: what goes into a run
+  user   [label="User\n(CLI or Streamlit UI)"];
+  router [label="Skill router\n(keyword match in code,\nnot chosen by the LLM)"];
+  skills [label="Skills (SKILL.md)\nfiling_summary\nportfolio_briefing"];
+  memory [label="Memory (SQLite)\nholdings, watchlist,\npast briefings"];
+
+  // row 2
+  loop   [label="Main agent loop\nQwen3 4B on Ollama\n(max 12 steps, scope rule,\nmid-run notes shown)", penwidth=2];
+
+  // row 3
+  check  [label="Number check\n(before answering)"];
+  claim  [label="Claim check\n(links, \"since last\nbriefing\", performance)"];
+  perm   [label="Permission check\nallow / ask / deny"];
+  tracer [label="Tracer\nrun ID, JSON log,\nredaction"];
+
+  // row 4: what the permission check lets through
+  local  [label="get_holdings\nupdate_watchlist\n(asks first)"];
+  prices [label="get_prices\n(Alpha Vantage)"];
+  news   [label="News subagent\n(find_news)"];
+  reader [label="Filing reader\nsubagent"];
+
+  // row 5: data sources
+  av     [label="Alpha Vantage API\n(prices, cached)"];
+  gdelt  [label="GDELT news API\n(free, cached)"];
+  edgar  [label="MCP server\nSEC EDGAR"];
+  fred   [label="MCP server\nFRED", style=dashed];
+
+  {rank=same; user; router; skills; memory;}
+  {rank=same; check; claim; perm; tracer;}
+  {rank=same; local; prices; news; reader;}
+  {rank=same; av; gdelt; edgar; fred;}
+
+  user -> loop    [label=" request"];
+  loop -> user    [label=" answer"];
+  router -> skills [style=invis];
+  router -> loop  [label=" picks skill"];
+  skills -> loop;
+  memory -> loop  [dir=both];
+
+  loop -> check   [dir=both];
+  check -> claim;
+  loop -> perm    [dir=both, label=" tool calls"];
+  loop -> tracer  [style=dotted, label=" every step"];
+
+  perm -> local;
+  perm -> prices;
+  perm -> news    [label=" delegate"];
+  perm -> reader  [label=" delegate"];
+  perm -> edgar   [label=" recent_filings"];
+  perm -> fred    [style=dashed];
+
+  prices -> av;
+  news -> gdelt   [label=" get_news"];
+  reader -> edgar [label=" filing_text"];
+}
